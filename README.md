@@ -61,7 +61,7 @@ I enjoy turning innovative ideas into real-world projects.
 ## 🌐 Connect With Me
 
 - Portfolio: https://incredibletechlab.github.io/incredible-tech-projects/
-- LinkedIn: [Add your LinkedIn URL]
+- LinkedIn: https://www.linkedin.com/in/mohammed-amhar/
 - GitHub: https://github.com/incredibletechlab
 
 ---
